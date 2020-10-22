@@ -12,6 +12,7 @@ Maven plugins used: Jacoco and SureFire to run tests and generate code coverage 
     <version>${jacoco.version}</version>
     <configuration> <!-- Any configurations go here -->
         <excludes> <!-- These are files/packages to exclude when generating the code coverage report -->
+            <!-- These are optional, even the configuration tag above and can be removed -->
             <exclude>com/eligibility/benefit/util/**/*</exclude>
             <exclude>com/eligibility/benefit/model/**/*</exclude>
             <exclude>**/*Configuration.*</exclude>
